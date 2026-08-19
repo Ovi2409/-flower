@@ -1,0 +1,2261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>1000% Love Test 💗</title>
+
+<style>
+/* =========================================================
+   RESET
+========================================================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html,
+body{
+    width:100%;
+    height:100%;
+}
+
+body{
+    overflow:hidden;
+    background:#080608;
+    font-family:
+        "Trebuchet MS",
+        Arial,
+        sans-serif;
+}
+
+
+/* =========================================================
+   APP
+========================================================= */
+
+.app{
+    width:100%;
+    height:100vh;
+    height:100svh;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    background:#080608;
+}
+
+.phone{
+    position:relative;
+
+    width:min(100%,900px);
+    height:min(100vh,850px);
+    height:min(100svh,850px);
+
+    overflow:hidden;
+
+    background:
+        radial-gradient(
+            circle at 10% 10%,
+            #ffffffaa,
+            transparent 25%
+        ),
+        radial-gradient(
+            circle at 90% 90%,
+            #ffc4d555,
+            transparent 35%
+        ),
+        linear-gradient(
+            135deg,
+            #fff5f7,
+            #fbe3e9
+        );
+
+    color:#67142f;
+}
+
+
+/* =========================================================
+   SCREENS
+========================================================= */
+
+.screen{
+    position:absolute;
+    inset:0;
+
+    display:none;
+
+    overflow-y:auto;
+    overflow-x:hidden;
+
+    animation:screenIn .45s ease;
+}
+
+.screen.active{
+    display:flex;
+}
+
+@keyframes screenIn{
+
+    from{
+        opacity:0;
+        transform:scale(.97);
+    }
+
+    to{
+        opacity:1;
+        transform:scale(1);
+    }
+}
+
+
+/* =========================================================
+   COMMON
+========================================================= */
+
+.center{
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+
+    padding:30px;
+}
+
+h1{
+    color:#c72f62;
+
+    font-size:
+        clamp(30px,6vw,58px);
+
+    font-weight:900;
+
+    line-height:1.05;
+
+    margin-bottom:12px;
+}
+
+h2{
+    color:#771638;
+
+    font-size:
+        clamp(24px,4.5vw,42px);
+
+    margin-bottom:8px;
+}
+
+p{
+    color:#81465a;
+
+    font-size:
+        clamp(15px,2.2vw,20px);
+
+    line-height:1.55;
+}
+
+.button{
+    border:none;
+    outline:none;
+
+    margin-top:22px;
+
+    padding:14px 32px;
+
+    border-radius:50px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #e33e70,
+            #bd2457
+        );
+
+    color:#fff;
+
+    font-size:17px;
+    font-weight:800;
+
+    cursor:pointer;
+
+    box-shadow:
+        0 10px 25px #c52d6035;
+
+    transition:
+        transform .2s ease,
+        box-shadow .2s ease;
+}
+
+.button:hover{
+    transform:translateY(-3px);
+
+    box-shadow:
+        0 14px 30px #c52d6045;
+}
+
+.button:active{
+    transform:scale(.96);
+}
+
+
+/* =========================================================
+   START SCREEN
+========================================================= */
+
+.start{
+    background:
+        radial-gradient(
+            circle at 20% 15%,
+            #ffffffdd,
+            transparent 28%
+        ),
+        radial-gradient(
+            circle at 80% 80%,
+            #ffc4d866,
+            transparent 30%
+        ),
+        linear-gradient(
+            135deg,
+            #fff2f5,
+            #f8dce4
+        );
+}
+
+.start-heart{
+    font-size:110px;
+
+    animation:
+        heartBeat 1.4s infinite;
+}
+
+@keyframes heartBeat{
+
+    0%,100%{
+        transform:scale(1);
+    }
+
+    50%{
+        transform:scale(1.13);
+    }
+}
+
+.start h1{
+    margin-top:18px;
+}
+
+
+/* =========================================================
+   FLOATING HEARTS
+========================================================= */
+
+.floating-hearts{
+    position:absolute;
+    inset:0;
+
+    pointer-events:none;
+
+    overflow:hidden;
+}
+
+.floating-heart{
+    position:absolute;
+
+    bottom:-50px;
+
+    font-size:
+        clamp(18px,4vw,32px);
+
+    opacity:0;
+
+    animation:
+        rise linear infinite;
+}
+
+@keyframes rise{
+
+    0%{
+        transform:
+            translateY(0)
+            rotate(0deg);
+
+        opacity:0;
+    }
+
+    15%{
+        opacity:.7;
+    }
+
+    85%{
+        opacity:.7;
+    }
+
+    100%{
+        transform:
+            translateY(-110vh)
+            rotate(30deg);
+
+        opacity:0;
+    }
+}
+
+
+/* =========================================================
+   LOVE TEST
+========================================================= */
+
+.test{
+    flex-direction:column;
+
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+
+    padding:25px;
+
+    background:
+        radial-gradient(
+            circle at 15% 15%,
+            #ffffffaa,
+            transparent 30%
+        ),
+        #fdebed;
+}
+
+.test-character{
+    font-size:82px;
+
+    min-height:90px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    animation:
+        characterFloat 2s ease-in-out infinite;
+}
+
+@keyframes characterFloat{
+
+    0%,100%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-8px);
+    }
+}
+
+.test-title{
+    margin-top:5px;
+}
+
+
+/* =========================================================
+   PERCENTAGE
+========================================================= */
+
+.percentage{
+    color:#c52e61;
+
+    font-size:
+        clamp(38px,7vw,64px);
+
+    font-weight:900;
+
+    line-height:1;
+
+    margin:12px 0 8px;
+}
+
+
+/* =========================================================
+   METER
+========================================================= */
+
+.meter{
+    position:relative;
+
+    width:
+        min(90vw,520px);
+
+    height:230px;
+
+    margin-top:8px;
+}
+
+.meter-arc{
+    position:absolute;
+
+    left:50%;
+    bottom:25px;
+
+    transform:translateX(-50%);
+
+    width:min(88vw,440px);
+    height:min(44vw,220px);
+
+    border-radius:
+        440px 440px 0 0;
+
+    background:
+        conic-gradient(
+            from 270deg,
+            #ffd4df 0deg,
+            #f7a1b7 40deg,
+            #ed6d8e 90deg,
+            #d73366 135deg,
+            #a70d43 180deg
+        );
+
+    clip-path:
+        polygon(
+            0 100%,
+            3% 67%,
+            12% 42%,
+            25% 20%,
+            40% 7%,
+            50% 0,
+            60% 7%,
+            75% 20%,
+            88% 42%,
+            97% 67%,
+            100% 100%
+        );
+}
+
+.meter-inner{
+    position:absolute;
+
+    left:50%;
+    bottom:25px;
+
+    transform:translateX(-50%);
+
+    width:min(75vw,350px);
+    height:min(37.5vw,175px);
+
+    background:#fdebed;
+
+    border-radius:
+        350px 350px 0 0;
+}
+
+.meter-label{
+    position:absolute;
+
+    left:50%;
+    bottom:50px;
+
+    transform:translateX(-50%);
+
+    z-index:5;
+
+    color:#76203e;
+
+    font-family:cursive;
+
+    font-size:
+        clamp(32px,6vw,48px);
+}
+
+.meter-heart-left,
+.meter-heart-right{
+    position:absolute;
+
+    bottom:62px;
+
+    z-index:6;
+
+    color:#d93a6b;
+
+    font-size:25px;
+}
+
+.meter-heart-left{
+    left:calc(50% - 125px);
+}
+
+.meter-heart-right{
+    right:calc(50% - 125px);
+}
+
+
+/* =========================================================
+   NEEDLE
+========================================================= */
+
+.needle{
+    position:absolute;
+
+    left:50%;
+    bottom:27px;
+
+    z-index:10;
+
+    width:5px;
+    height:150px;
+
+    background:#831b42;
+
+    border-radius:10px;
+
+    transform:
+        translateX(-50%)
+        rotate(-80deg);
+
+    transform-origin:
+        50% 100%;
+
+    transition:
+        transform .35s ease;
+}
+
+.needle::after{
+    content:"";
+
+    position:absolute;
+
+    left:50%;
+    bottom:-9px;
+
+    transform:translateX(-50%);
+
+    width:22px;
+    height:22px;
+
+    border-radius:50%;
+
+    background:#fff;
+
+    border:6px solid #831b42;
+}
+
+
+/* =========================================================
+   RANGE
+========================================================= */
+
+.slider-wrap{
+    width:min(90%,470px);
+
+    margin-top:0;
+}
+
+.range{
+    width:100%;
+
+    appearance:none;
+
+    height:7px;
+
+    border-radius:10px;
+
+    background:
+        linear-gradient(
+            90deg,
+            #f4a0b7,
+            #d32d61
+        );
+
+    outline:none;
+
+    cursor:pointer;
+}
+
+.range::-webkit-slider-thumb{
+    appearance:none;
+
+    width:25px;
+    height:25px;
+
+    border-radius:50%;
+
+    background:#c72f62;
+
+    border:5px solid #fff;
+
+    box-shadow:
+        0 3px 10px #a9234d55;
+}
+
+.range::-moz-range-thumb{
+    width:25px;
+    height:25px;
+
+    border-radius:50%;
+
+    background:#c72f62;
+
+    border:5px solid #fff;
+}
+
+.slider-text{
+    margin-top:10px;
+
+    color:#a0526d;
+
+    font-size:14px;
+}
+
+
+/* =========================================================
+   RESULT
+========================================================= */
+
+.result{
+    flex-direction:column;
+
+    align-items:center;
+    justify-content:center;
+
+    text-align:center;
+
+    padding:30px;
+
+    background:
+        radial-gradient(
+            circle at 20% 20%,
+            #ffffffdd,
+            transparent 30%
+        ),
+        #fce9ee;
+}
+
+.result-decoration{
+    font-size:55px;
+
+    margin-bottom:12px;
+
+    animation:
+        characterFloat 2s infinite;
+}
+
+.result h1{
+    max-width:700px;
+}
+
+.result-subtitle{
+    margin-bottom:20px;
+}
+
+
+/* =========================================================
+   GIFTS
+========================================================= */
+
+.gift-container{
+    display:flex;
+
+    align-items:flex-end;
+    justify-content:center;
+
+    gap:
+        clamp(12px,6vw,65px);
+
+    margin-top:45px;
+}
+
+.gift{
+    position:relative;
+
+    width:
+        clamp(85px,18vw,145px);
+
+    height:
+        clamp(100px,20vw,165px);
+
+    border:none;
+
+    background:none;
+
+    cursor:pointer;
+
+    transition:
+        transform .25s ease;
+}
+
+.gift:hover{
+    transform:
+        translateY(-12px)
+        rotate(-2deg);
+}
+
+.gift-body{
+    position:absolute;
+
+    left:5%;
+    bottom:0;
+
+    width:90%;
+    height:70%;
+
+    background:
+        linear-gradient(
+            90deg,
+            #b6e7f5,
+            #91d4e9
+        );
+
+    border:
+        3px solid #69afc7;
+
+    border-radius:6px;
+
+    box-shadow:
+        0 10px 20px #7d426522;
+}
+
+.gift-body::before{
+    content:"";
+
+    position:absolute;
+
+    left:50%;
+    top:0;
+
+    transform:translateX(-50%);
+
+    width:18%;
+
+    height:100%;
+
+    background:#f28aa1;
+}
+
+.gift-lid{
+    position:absolute;
+
+    left:0;
+    top:25%;
+
+    width:100%;
+    height:22%;
+
+    background:#b6e7f5;
+
+    border:
+        3px solid #69afc7;
+
+    border-radius:5px;
+
+    z-index:2;
+}
+
+.gift-bow{
+    position:absolute;
+
+    left:50%;
+    top:0;
+
+    transform:
+        translateX(-50%);
+
+    z-index:5;
+
+    font-size:
+        clamp(32px,7vw,52px);
+
+    color:#f07d98;
+}
+
+
+/* =========================================================
+   GIFT PAGES
+========================================================= */
+
+.gift-page{
+    flex-direction:column;
+
+    align-items:center;
+
+    justify-content:flex-start;
+
+    text-align:center;
+
+    padding:
+        70px 25px 35px;
+
+    background:
+        radial-gradient(
+            circle at 20% 10%,
+            #ffffffdd,
+            transparent 30%
+        ),
+        #fbe9ee;
+
+    overflow-y:auto;
+}
+
+.back-button{
+    position:absolute;
+
+    top:20px;
+    left:20px;
+
+    width:45px;
+    height:45px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:#ffffffcc;
+
+    color:#8b3150;
+
+    font-size:25px;
+
+    cursor:pointer;
+
+    box-shadow:
+        0 5px 15px #7d163515;
+}
+
+.gift-page-title{
+    margin-bottom:15px;
+}
+
+
+/* =========================================================
+   BOUQUET
+========================================================= */
+
+.bouquet-area{
+    position:relative;
+
+    width:min(90vw,600px);
+
+    min-height:300px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    margin:15px auto;
+}
+
+.bouquet-flower{
+    font-size:
+        clamp(100px,22vw,190px);
+
+    animation:
+        bouquetSway 2.5s ease-in-out infinite alternate;
+
+    filter:
+        drop-shadow(
+            0 10px 10px #7d163525
+        );
+}
+
+@keyframes bouquetSway{
+
+    from{
+        transform:rotate(-3deg);
+    }
+
+    to{
+        transform:rotate(3deg);
+    }
+}
+
+.bouquet-note{
+    position:absolute;
+
+    width:
+        clamp(130px,25vw,190px);
+
+    padding:12px;
+
+    background:#fff8f2;
+
+    border:
+        2px solid #e3b4bf;
+
+    border-radius:18px;
+
+    color:#71364c;
+
+    font-family:cursive;
+
+    font-size:14px;
+
+    box-shadow:
+        0 6px 18px #7d163515;
+}
+
+.note-1{
+    left:0;
+    top:5%;
+}
+
+.note-2{
+    left:0;
+    bottom:5%;
+}
+
+.note-3{
+    right:0;
+    top:5%;
+}
+
+.note-4{
+    right:0;
+    bottom:5%;
+}
+
+
+/* =========================================================
+   LOVE PASS
+========================================================= */
+
+.ticket{
+    width:min(90%,650px);
+
+    margin-top:20px;
+
+    padding:30px;
+
+    border-radius:20px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #fff9fb,
+            #f9dce5
+        );
+
+    border:
+        3px dashed #cf5579;
+
+    box-shadow:
+        0 15px 35px #7d163520;
+}
+
+.ticket-icon{
+    font-size:90px;
+}
+
+.ticket-number{
+    font-size:14px;
+
+    letter-spacing:4px;
+
+    color:#b52a59;
+
+    margin-top:15px;
+}
+
+
+/* =========================================================
+   SURPRISE
+========================================================= */
+
+.surprise-heart{
+    font-size:130px;
+
+    animation:
+        heartBeat 1.4s infinite;
+}
+
+.surprise-text{
+    max-width:600px;
+}
+
+
+/* =========================================================
+   LETTER
+========================================================= */
+
+.letter-page{
+    flex-direction:column;
+
+    align-items:center;
+
+    justify-content:flex-start;
+
+    text-align:center;
+
+    padding:
+        65px 20px 30px;
+
+    overflow-y:auto;
+}
+
+.letter{
+    width:min(92%,700px);
+
+    padding:
+        clamp(25px,5vw,50px);
+
+    margin-top:15px;
+
+    text-align:left;
+
+    color:#593b31;
+
+    line-height:1.85;
+
+    font-size:
+        clamp(14px,2vw,18px);
+
+    background:
+        repeating-linear-gradient(
+            to bottom,
+            #fff4c9 0,
+            #fff4c9 35px,
+            #dfcc9c 36px
+        );
+
+    border-radius:8px;
+
+    box-shadow:
+        0 15px 35px #6d334420;
+}
+
+.letter p{
+    color:#593b31;
+
+    margin-bottom:18px;
+}
+
+.signature{
+    text-align:right;
+
+    color:#cf2f60 !important;
+
+    font-weight:900;
+}
+
+
+/* =========================================================
+   FINAL
+========================================================= */
+
+.final{
+    background:
+        radial-gradient(
+            circle at 50% 20%,
+            #ffffffdd,
+            transparent 35%
+        ),
+        linear-gradient(
+            135deg,
+            #fff0f4,
+            #f7d9e2
+        );
+}
+
+.final-heart{
+    font-size:
+        clamp(90px,20vw,150px);
+
+    animation:
+        heartBeat 1.3s infinite;
+}
+
+.final h1{
+    margin-top:15px;
+}
+
+.love-1000{
+    color:#d52e62;
+
+    font-size:
+        clamp(26px,5vw,45px);
+
+    font-weight:900;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media(max-width:600px){
+
+    .phone{
+        width:100%;
+        height:100svh;
+    }
+
+    .test-character{
+        font-size:68px;
+    }
+
+    .meter{
+        height:205px;
+    }
+
+    .meter-arc{
+        width:330px;
+        height:165px;
+    }
+
+    .meter-inner{
+        width:255px;
+        height:128px;
+    }
+
+    .needle{
+        height:125px;
+    }
+
+    .meter-heart-left{
+        left:calc(50% - 105px);
+    }
+
+    .meter-heart-right{
+        right:calc(50% - 105px);
+    }
+
+    .gift-container{
+        margin-top:55px;
+    }
+
+    .gift{
+        width:90px;
+        height:115px;
+    }
+
+    .bouquet-area{
+        min-height:410px;
+    }
+
+    .bouquet-note{
+        width:135px;
+        font-size:12px;
+    }
+
+    .note-1{
+        left:0;
+        top:0;
+    }
+
+    .note-2{
+        left:0;
+        bottom:0;
+    }
+
+    .note-3{
+        right:0;
+        top:0;
+    }
+
+    .note-4{
+        right:0;
+        bottom:0;
+    }
+
+}
+
+
+/* =========================================================
+   EXTRA SMALL MOBILE
+========================================================= */
+
+@media(max-width:380px){
+
+    h1{
+        font-size:29px;
+    }
+
+    .test-character{
+        font-size:58px;
+    }
+
+    .meter{
+        transform:scale(.88);
+        margin-top:-10px;
+        margin-bottom:-10px;
+    }
+
+    .gift{
+        width:75px;
+        height:100px;
+    }
+
+    .gift-container{
+        gap:4px;
+    }
+
+}
+</style>
+</head>
+
+
+<body>
+
+<div class="app">
+
+<div class="phone">
+
+
+<!-- =====================================================
+     START
+===================================================== -->
+
+<section
+    class="screen active start center"
+    id="startScreen"
+
+
+    <div
+        class="floating-hearts"
+        id="floatingHearts"
+    ></div>
+
+
+    <div class="start-heart">
+        💗
+    </div>
+
+
+    <h1>
+        Let's Take a Love Test
+    </h1>
+
+
+    <p>
+        Let's see how much you really love me 🥹💕
+    </p>
+
+
+    <button
+        class="button"
+        onclick="showScreen('testScreen')"
+    >
+        Start the Test →
+    </button>
+
+</section>
+
+
+
+<!-- =====================================================
+     LOVE TEST
+===================================================== -->
+
+<section
+    class="screen test"
+    id="testScreen"
+
+
+    <div
+        class="test-character"
+        id="character"
+    >
+        🥺
+    </div>
+
+
+    <h2
+        class="test-title"
+        id="question"
+    >
+        How much do you love me?
+    </h2>
+
+
+    <div
+        class="percentage"
+        id="percentage"
+    >
+        0%
+    </div>
+
+
+    <div class="meter">
+
+        <div class="meter-arc"></div>
+
+        <div class="meter-inner"></div>
+
+
+        <div class="meter-heart-left">
+            ♡
+        </div>
+
+
+        <div class="meter-heart-right">
+            ♡
+        </div>
+
+
+        <div class="meter-label">
+            love
+        </div>
+
+
+        <div
+            class="needle"
+            id="needle"
+        ></div>
+
+    </div>
+
+
+    <div class="slider-wrap">
+
+        <input
+            class="range"
+            id="loveSlider"
+            type="range"
+            min="0"
+            max="1000"
+            step="1"
+            value="0"
+        >
+
+        <div class="slider-text">
+            Slide to show your love 💕
+        </div>
+
+    </div>
+
+
+    <button
+        class="button"
+        id="continueButton"
+    >
+        Continue →
+    </button>
+
+</section>
+
+
+
+<!-- =====================================================
+     RESULT / GIFTS
+===================================================== -->
+
+<section
+    class="screen result"
+    id="resultScreen"
+
+
+    <div class="result-decoration">
+        💕💗💕
+    </div>
+
+
+    <h1>
+        You passed the love test!
+    </h1>
+
+
+    <p class="result-subtitle">
+        Your surprises are waiting for you 🎁
+    </p>
+
+
+    <div class="gift-container">
+
+
+        <!-- GIFT 1 -->
+
+        <button
+            class="gift"
+            onclick="showScreen('bouquetScreen')"
+            aria-label="Gift one"
+        >
+
+            <div class="gift-bow">
+                🎀
+            </div>
+
+            <div class="gift-body"></div>
+
+            <div class="gift-lid"></div>
+
+        </button>
+
+
+
+        <!-- GIFT 2 -->
+
+        <button
+            class="gift"
+            onclick="showScreen('ticketScreen')"
+            aria-label="Gift two"
+        >
+
+            <div class="gift-bow">
+                🎀
+            </div>
+
+            <div class="gift-body"></div>
+
+            <div class="gift-lid"></div>
+
+        </button>
+
+
+
+        <!-- GIFT 3 -->
+
+        <button
+            class="gift"
+            onclick="showScreen('surpriseScreen')"
+            aria-label="Gift three"
+        >
+
+            <div class="gift-bow">
+                🎀
+            </div>
+
+            <div class="gift-body"></div>
+
+            <div class="gift-lid"></div>
+
+        </button>
+
+    </div>
+
+
+    <p class="slider-text">
+        Choose a gift 💝
+    </p>
+
+</section>
+
+
+
+<!-- =====================================================
+     BOUQUET
+===================================================== -->
+
+<section
+    class="screen gift-page"
+    id="bouquetScreen"
+
+
+    <button
+        class="back-button"
+        onclick="showScreen('resultScreen')"
+    >
+        ←
+    </button>
+
+
+    <h1 class="gift-page-title">
+        Your Bouquet 🌹
+    </h1>
+
+
+    <p>
+        A little bouquet for the person
+        who makes my heart bloom.
+    </p>
+
+
+    <div class="bouquet-area">
+
+
+        <div class="bouquet-note note-1">
+            You make my heart bloom. 🌸
+        </div>
+
+
+        <div class="bouquet-note note-2">
+            I choose you every day. 💗
+        </div>
+
+
+        <div class="bouquet-flower">
+            💐
+        </div>
+
+
+        <div class="bouquet-note note-3">
+            Life feels sweeter with you. 🍓
+        </div>
+
+
+        <div class="bouquet-note note-4">
+            My love keeps growing. 💕
+        </div>
+
+    </div>
+
+
+    <button
+        class="button"
+        onclick="showScreen('letterScreen')"
+    >
+        Next →
+    </button>
+
+</section>
+
+
+
+<!-- =====================================================
+     LOVE TICKET
+===================================================== -->
+
+<section
+    class="screen gift-page"
+    id="ticketScreen"
+
+
+    <button
+        class="back-button"
+        onclick="showScreen('resultScreen')"
+    >
+        ←
+    </button>
+
+
+    <h1>
+        A Ticket To My Heart 💌
+    </h1>
+
+
+    <div class="ticket">
+
+        <div class="ticket-icon">
+            🎟️
+        </div>
+
+
+        <h2>
+            LOVE PASS
+        </h2>
+
+
+        <p>
+            Admit One
+            <br>
+            To My Heart
+        </p>
+
+
+        <div class="ticket-number">
+            FOREVER • 1000% • LOVE
+        </div>
+
+    </div>
+
+
+    <button
+        class="button"
+        onclick="showScreen('letterScreen')"
+    >
+        Open the Letter →
+    </button>
+
+</section>
+
+
+
+<!-- =====================================================
+     SURPRISE
+===================================================== -->
+
+<section
+    class="screen gift-page center"
+    id="surpriseScreen"
+
+
+    <button
+        class="back-button"
+        onclick="showScreen('resultScreen')"
+    >
+        ←
+    </button>
+
+
+    <div class="surprise-heart">
+        💝
+    </div>
+
+
+    <h1>
+        A Little Surprise
+    </h1>
+
+
+    <p class="surprise-text">
+        There is one thing I could never wrap
+        inside a gift box:
+        how much you mean to me. ❤️
+    </p>
+
+
+    <button
+        class="button"
+        onclick="showScreen('letterScreen')"
+    >
+        Read My Letter →
+    </button>
+
+</section>
+
+
+
+<!-- =====================================================
+     LETTER
+===================================================== -->
+
+<section
+    class="screen letter-page"
+    id="letterScreen"
+
+
+    <button
+        class="back-button"
+        onclick="showScreen('resultScreen')"
+    >
+        ←
+    </button>
+
+
+    <h1>
+        A Letter From My Heart 💌
+    </h1>
+
+
+    <div class="letter">
+
+        <p>
+            My love,
+        </p>
+
+
+        <p>
+            You make my life feel more beautiful
+            and meaningful, and I feel so lucky
+            to have you.
+        </p>
+
+
+        <p>
+            I love you wholeheartedly.
+            You make me smile, you make me feel
+            safe, and you bring so much happiness
+            into my world.
+        </p>
+
+
+        <p>
+            Sometimes words are not enough to
+            explain what I feel for you.
+            But if I had to choose one person
+            again and again, I would choose you
+            every single time.
+        </p>
+
+
+        <p>
+            Thank you for being you.
+            Thank you for filling my heart
+            with so much love.
+        </p>
+
+
+        <p>
+            No matter what happens,
+            I will always choose you.
+        </p>
+
+
+        <p class="signature">
+            Always yours,
+            <br>
+            With all my love. 💗
+        </p>
+
+    </div>
+
+
+    <button
+        class="button"
+        onclick="showScreen('finalScreen')"
+    >
+        One Last Thing →
+    </button>
+
+</section>
+
+
+
+<!-- =====================================================
+     FINAL
+===================================================== -->
+
+<section
+    class="screen final center"
+    id="finalScreen"
+
+
+    <div class="final-heart">
+        💗
+    </div>
+
+
+    <h1>
+        I Love You
+    </h1>
+
+
+    <div class="love-1000">
+        1000% + Forever ❤️
+    </div>
+
+
+    <p>
+        You didn't just pass the test...
+        <br>
+        You became my favorite answer. 🥹
+    </p>
+
+
+    <button
+        class="button"
+        onclick="restart()"
+    >
+        Test Again ↻
+    </button>
+
+</section>
+
+
+</div>
+
+</div>
+
+
+
+<script>
+
+/* =========================================================
+   SCREEN CONTROL
+========================================================= */
+
+const screens =
+    document.querySelectorAll(".screen");
+
+
+function showScreen(screenId){
+
+    screens.forEach(screen => {
+
+        screen.classList.remove("active");
+
+    });
+
+
+    const screen =
+        document.getElementById(screenId);
+
+
+    if(screen){
+
+        screen.classList.add("active");
+
+    }
+
+
+    createHearts(8);
+
+}
+
+
+
+/* =========================================================
+   LOVE SLIDER
+========================================================= */
+
+const slider =
+    document.getElementById("loveSlider");
+
+const percentage =
+    document.getElementById("percentage");
+
+const needle =
+    document.getElementById("needle");
+
+const question =
+    document.getElementById("question");
+
+const character =
+    document.getElementById("character");
+
+
+function updateLove(){
+
+    const value =
+        Number(slider.value);
+
+
+    percentage.textContent =
+        value + "%";
+
+
+    /*
+        Needle:
+        0%   = -80deg
+        1000% = +80deg
+    */
+
+    const angle =
+        -80 +
+        (value / 1000) * 160;
+
+
+    needle.style.transform =
+        translateX(-50%) rotate(${angle}deg);
+
+
+    /* =====================
+       TEXT / CHARACTER
+    ===================== */
+
+
+    if(value < 100){
+
+        question.textContent =
+            "How much do you love me?";
+
+        character.textContent =
+            "🥺";
+
+    }
+
+    else if(value < 250){
+
+        question.textContent =
+            "Only that much?";
+
+        character.textContent =
+            "😭";
+
+    }
+
+    else if(value < 400){
+
+        question.textContent =
+            "Can you love me a little more?";
+
+        character.textContent =
+            "🥹";
+
+    }
+
+    else if(value < 550){
+
+        question.textContent =
+            "Half? Seriously?";
+
+        character.textContent =
+            "🥺";
+
+    }
+
+    else if(value < 700){
+
+        question.textContent =
+            "That's getting better...";
+
+        character.textContent =
+            "😳";
+
+    }
+
+    else if(value < 850){
+
+        question.textContent =
+            "Aww, that's more like it!";
+
+        character.textContent =
+            "🥰";
+
+    }
+
+    else if(value < 950){
+
+        question.textContent =
+            "Almost there...";
+
+        character.textContent =
+            "😍";
+
+    }
+
+    else if(value < 1000){
+
+        question.textContent =
+            "Just a little more!";
+
+        character.textContent =
+            "💗";
+
+    }
+
+    else{
+
+        question.textContent =
+            "1000%?! That's perfect!";
+
+        character.textContent =
+            "🥰";
+
+    }
+
+}
+
+
+
+/* =========================================================
+   SLIDER EVENT
+========================================================= */
+
+slider.addEventListener(
+    "input",
+    updateLove
+);
+
+
+
+/* =========================================================
+   CONTINUE BUTTON
+========================================================= */
+
+const continueButton =
+    document.getElementById("continueButton");
+
+
+continueButton.addEventListener(
+    "click",
+    function(){
+
+        /*
+            Always finish at 1000%.
+        */
+
+        if(Number(slider.value) < 1000){
+
+            slider.value = 1000;
+
+            updateLove();
+
+            createHearts(20);
+
+
+            setTimeout(
+                function(){
+
+                    showScreen("resultScreen");
+
+                },
+                900
+            );
+
+        }
+
+        else{
+
+            createHearts(20);
+
+            showScreen("resultScreen");
+
+        }
+
+    }
+);
+
+
+
+/* =========================================================
+   FLOATING HEART GENERATOR
+========================================================= */
+
+const heartContainer =
+    document.getElementById("floatingHearts");
+
+
+function createHearts(amount = 10){
+
+    const container =
+        document.querySelector(".phone");
+
+
+    for(let i = 0; i < amount; i++){
+
+        const heart =
+            document.createElement("div");
+
+
+        heart.className =
+            "floating-heart";
+
+
+        const types =
+            [
+                "💗",
+                "💕",
+                "💖",
+                "💓",
+                "♡",
+                "♥"
+            ];
+
+
+        heart.textContent =
+            types[
+                Math.floor(
+                    Math.random() *
+                    types.length
+                )
+            ];
+
+
+        heart.style.left =
+            Math.random() * 100 + "%";
+
+
+        heart.style.bottom =
+            "-40px";
+
+
+        heart.style.animationDuration =
+            (3 + Math.random() * 3) + "s";
+
+
+        heart.style.animationDelay =
+            (Math.random() * .7) + "s";
+
+
+        container.appendChild(heart);
+
+
+        setTimeout(
+            function(){
+
+                heart.remove();
+
+            },
+            6500
+        );
+
+    }
+
+}
+
+
+
+/* =========================================================
+   INITIAL HEARTS
+========================================================= */
+
+for(let i = 0; i < 12; i++){
+
+    const heart =
+        document.createElement("div");
+
+
+    heart.className =
+        "floating-heart";
+
+
+    heart.textContent =
+        [
+            "♡",
+            "💗",
+            "💕"
+        ][i % 3];
+
+
+    heart.style.left =
+        Math.random() * 100 + "%";
+
+
+    heart.style.animationDelay =
+        Math.random() * 5 + "s";
+
+
+    heart.style.animationDuration =
+        4 + Math.random() * 4 + "s";
+
+
+    heartContainer.appendChild(heart);
+
+}
+
+
+
+/* =========================================================
+   RESTART
+========================================================= */
+
+function restart(){
+
+    slider.value = 0;
+
+    updateLove();
+
+    showScreen("startScreen");
+
+}
+
+
+
+/* =========================================================
+   KEYBOARD SUPPORT
+========================================================= */
+
+document.addEventListener(
+    "keydown",
+    function(event){
+
+        const test =
+            document.getElementById("testScreen");
+
+
+        if(!test.classList.contains("active")){
+            return;
+        }
+
+
+        let value =
+            Number(slider.value);
+
+
+        if(event.key === "ArrowRight"){
+
+            value += 10;
+
+        }
+
+
+        if(event.key === "ArrowLeft"){
+
+            value -= 10;
+
+        }
+
+
+        value =
+            Math.max(
+                0,
+                Math.min(
+                    1000,
+                    value
+                )
+            );
+
+
+        slider.value =
+            value;
+
+
+        updateLove();
+
+    }
+);
+
+
+
+/* =========================================================
+   TOUCH SWIPE
+========================================================= */
+
+let touchStartX = 0;
+
+
+document.addEventListener(
+    "touchstart",
+    function(event){
+
+        touchStartX =
+            event.touches[0].clientX;
+
+    },
+    {
+        passive:true
+    }
+);
+
+
+document.addEventListener(
+    "touchend",
+    function(event){
+
+        const test =
+            document.getElementById("testScreen");
+
+
+        if(!test.classList.contains("active")){
+            return;
+        }
+
+
+        const touchEndX =
+            event.changedTouches[0].clientX;
+
+
+        const distance =
+            touchEndX - touchStartX;
+
+
+        if(Math.abs(distance) < 50){
+            return;
+        }
+
+
+        let value =
+            Number(slider.value);
+
+
+        if(distance > 0){
+
+            value += 25;
+
+        }
+
+        else{
+
+            value -= 25;
+
+        }
+
+
+        value =
+            Math.max(
+                0,
+                Math.min(
+                    1000,
+                    value
+                )
+            );
+
+
+        slider.value =
+            value;
+
+
+        updateLove();
+
+    },
+    {
+        passive:true
+    }
+);
+
+
+
+/* =========================================================
+   INITIAL STATE
+========================================================= */
+
+updateLove();
+
+</script>
+
+</body>
+</html>
